@@ -1,0 +1,8 @@
+{
+  "name": "Infinity AO",
+  "description": "Orquestador IA nativo para Android con chat multimodal, historial en la nube, taller de herramientas, terminal local, servidor y conectores MCP/Skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

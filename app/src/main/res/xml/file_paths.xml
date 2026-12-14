@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="studio_builds" path="studio_builds/" />
+    <files-path name="studio_workspace" path="studio_workspace/" />
+    <files-path name="tools_vault" path="tools_vault/" />
+    <files-path name="motor_central" path="motor_central/" />
+    <files-path name="system_apks" path="system_apks/" />
+    <files-path name="portal_web" path="portal_web/" />
+    <files-path name="voice_notes" path="voice_notes/" />
+    <files-path name="media_sanitized" path="media_sanitized/" />
+</paths>

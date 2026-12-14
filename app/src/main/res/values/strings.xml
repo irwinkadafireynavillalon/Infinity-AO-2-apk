@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Infinity</string>
+    <string name="app_brand_upper">INFINITY</string>
+    <string name="new_chat">+ Nueva charla</string>
+    <string name="history_header">HISTORIAL</string>
+    <string name="modules_header">Módulos de Infinity</string>
+    <string name="settings_title">Ajustes de Infinity</string>
+    <string name="empty_subtitle">Orquestador IA: elige automáticamente el modelo para programación, RAG, embeddings, memoria, MCP, observabilidad, automatización, investigación e imagen/video.</string>
+    <string name="firebase_notice_banner">Router Híbrido Infinity activo · Gemini vía Firebase AI Logic en Online y RAG Offline en proceso.</string>
+    <string name="input_placeholder">Escribe aquí… IA elige el modelo</string>
+    <string name="input_helper">Adjunta hasta 5 documentos de texto, imágenes o video · Voz nativa · Orquestador Infinity</string>
+    <string name="status_online">En línea</string>
+    <string name="status_offline">Apagado</string>
+    <string name="cd_open_menu">Abrir menú de navegación</string>
+    <string name="cd_attach">Adjuntar archivos o multimedia</string>
+    <string name="cd_mic">Dictado por voz</string>
+    <string name="cd_send">Enviar mensaje</string>
+    <string name="cd_logo">Logo de Infinity AOS</string>
+    <string name="cd_back">Regresar</string>
+</resources>
