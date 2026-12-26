@@ -28,5 +28,10 @@ Set these as protected environment variables in the deployment/runtime environme
 
 For local Termux use, store secrets in `~/.config/infinity/google-cloud.env` and the service-account JSON at the path referenced by `GOOGLE_APPLICATION_CREDENTIALS`; restrict file permissions to the owner.
 
+## Termux helper (sin secretos en Git)
+`tools/termux/setup_infinity_env.sh` genera `~/.config/infinity/google-cloud.env` con esta configuración y crea `~/.config/infinity/secrets.env` (chmod 600) pidiendo las claves por terminal, sin escribirlas en el repositorio. Plantilla: `tools/termux/google-cloud.env.example`.
+
+El `ANDROID_PACKAGE` por defecto es el `applicationId` real de este repositorio, `com.aistudio.infinityaos.zuehgw` (`app/build.gradle.kts`); el valor `com.aistudio.hyperao.qzvxrt` de la lista de arriba corresponde a otra aplicación.
+
 ## Important
 The service-account email addresses above identify principals; they are not private-key credentials. The API key values and private JSON key material must be supplied through a protected secret store. Never commit them to this repository, even if the repository is later made private.
